@@ -1,0 +1,12 @@
+request:
+    method: POST
+    url: 'https://apitest.cybersource.com/pts/v2/payments/7000000000000000000001/refunds'
+    headers: { Content-Type: application/json, v-c-merchant-id: testrest, Date: 'Tue, 01 Dec 2026 10:00:00 GMT', Digest: SHA-256=qYpU2f/pG8y9Ja1ZE151RB7CCT1zU6ENawndOh5/PZo=, signature: 'keyid="08c94330-f618-42a3-b09d-e1e43be5efda", algorithm="HmacSHA256", headers="host date request-target digest v-c-merchant-id", signature="CKPQK+RXw0mElyiYq1pKd7u1OPxO6G0/0OsLfYqQmpQ="' }
+    body: { clientReferenceInformation: { code: REF-1 }, orderInformation: { amountDetails: { totalAmount: '102.50', currency: USD } } }
+result:
+    id: '7000000000000000000002'
+    status: PENDING
+    orderReferenceNumber: REF-1
+    reconciliationId: rec-2
+    refundAmount: '102.50'
+    remoteResponse: { id: '7000000000000000000002', status: PENDING, reconciliationId: rec-2, clientReferenceInformation: { code: REF-1 }, refundAmountDetails: { refundAmount: '102.50', currency: USD } }

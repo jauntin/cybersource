@@ -1,0 +1,4 @@
+expired:
+    - 'The expired token is expired.'
+malformed:
+    - 'The malformed is not a valid token.'
