@@ -47,8 +47,8 @@ class RequestHeaders
                 $headers,
                 [
                     'signature' => $this->accessTokenHeader(
-                        'host date request-target v-c-merchant-id',
                         'host: '.$host."\ndate: ".$date."\nrequest-target: ".$method.' '.$resourcePath."\nv-c-merchant-id: ".$this->configuration->merchantId,
+                        'host date request-target v-c-merchant-id',
                     ),
                 ],
             );
