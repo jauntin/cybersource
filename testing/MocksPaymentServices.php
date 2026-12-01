@@ -4,8 +4,6 @@ namespace Jauntin\CyberSource\Testing;
 
 use Illuminate\Support\Carbon;
 use Jauntin\CyberSource\Api\ErrorResponse;
-use Jauntin\CyberSource\Api\KeyResponse;
-use Jauntin\CyberSource\Api\KeyService;
 use Jauntin\CyberSource\Api\PaymentResponse;
 use Jauntin\CyberSource\Api\PaymentService;
 use Jauntin\CyberSource\Api\PaymentStatus;
@@ -20,13 +18,10 @@ trait MocksPaymentServices
 
     protected MockInterface|RefundService $refundService;
 
-    protected MockInterface|KeyService $keyService;
-
     protected function mockPaymentServices(): void
     {
         $this->paymentService = $this->mock(PaymentService::class);
         $this->refundService = $this->mock(RefundService::class);
-        $this->keyService = $this->mock(KeyService::class);
     }
 
     protected function mockSuccessfulPayment(): void
@@ -83,7 +78,7 @@ trait MocksPaymentServices
         ]);
     }
 
-    private function responseAutomapper($response, array $values): PaymentResponse|RefundResponse|KeyResponse|ErrorResponse
+    private function responseAutomapper($response, array $values): PaymentResponse|RefundResponse|ErrorResponse
     {
         foreach (get_class_vars(get_class($response)) as $k => $_) {
             if (isset($values[$k])) {
