@@ -16,15 +16,15 @@
     }
   ],
   "require": {
-    "php": ">=8.3 <8.4",
-    "illuminate/support": "^10.0|^11.0|^12.0"
+    "php": "^8.3",
+    "illuminate/support": "^12.0|^13.0"
   },
   "require-dev": {
     "laravel/pint": "^1.22",
     "guzzlehttp/guzzle": "^7.9.3",
-    "orchestra/testbench": "^8.35.0|^9.5.2|^10.2.1",
-    "larastan/larastan": "^2.9.9|^3.4",
-    "phpunit/phpunit": "^10.5.45|^11.5.18",
+    "orchestra/testbench": "^10.2.1|^11.0",
+    "larastan/larastan": "^3.9.3",
+    "phpunit/phpunit": "^11.5.50|^12.5.8",
     "spatie/phpunit-snapshot-assertions": "^5.1.8"
   },
   "autoload": {

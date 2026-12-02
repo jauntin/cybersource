@@ -1,0 +1,13 @@
+request:
+    method: POST
+    url: 'https://apitest.cybersource.com/pts/v2/payments'
+    headers: { Content-Type: application/json, v-c-merchant-id: testrest, Date: 'Tue, 01 Dec 2026 10:00:00 GMT', Digest: SHA-256=CJkWnvSy8IDH9MUsWNDKT/J+Kzhvc01i6eiW1hAbtyE=, signature: 'keyid="08c94330-f618-42a3-b09d-e1e43be5efda", algorithm="HmacSHA256", headers="host date request-target digest v-c-merchant-id", signature="dziRMXDDrTS0brjJA8euSEeiCvIB5BlTW5IvoOfSu1M="' }
+    body: { tokenInformation: { transientTokenJwt: transient.jwt.token }, clientReferenceInformation: { code: REF-1 }, processingInformation: { capture: true, commerceIndicator: internet }, orderInformation: { amountDetails: { totalAmount: '102.50', currency: USD }, billTo: { firstName: Jane, lastName: Doe, company: 'Acme Events', address1: '1 Main St', locality: 'New York', administrativeArea: NY, postalCode: '10001', country: US, email: jane@example.com } } }
+result:
+    id: '7000000000000000000001'
+    status: AUTHORIZED
+    orderReferenceNumber: REF-1
+    approvalCode: '831000'
+    reconciliationId: rec-1
+    amount: '102.50'
+    remoteResponse: { id: '7000000000000000000001', status: AUTHORIZED, reconciliationId: rec-1, clientReferenceInformation: { code: REF-1 }, processorInformation: { approvalCode: '831000' }, orderInformation: { amountDetails: { totalAmount: '102.50', currency: USD } } }

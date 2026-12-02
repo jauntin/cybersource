@@ -1,0 +1,13 @@
+request:
+    method: POST
+    url: 'https://apitest.cybersource.com/microform/v2/sessions'
+    headers: { Content-Type: application/json, v-c-merchant-id: testrest, Date: 'Tue, 01 Dec 2026 10:00:00 GMT', Digest: SHA-256=pFDXFmLWJdXa4E6jtc36zKwKdRD5vQNGCLRwjfc2Frk=, signature: 'keyid="08c94330-f618-42a3-b09d-e1e43be5efda", algorithm="HmacSHA256", headers="host date request-target digest v-c-merchant-id", signature="bv05Cbn6HbNzsPt0AuR/f95E4Ohl8wA82vm6H4T0Maw="' }
+    body: { clientVersion: v2, targetOrigins: ['https://www.example.com'], allowedCardNetworks: [VISA, MASTERCARD], allowedPaymentTypes: [CARD], transientTokenResponseOptions: null }
+result:
+    captureContext: eyJraWQiOiJraWQtMSIsImFsZyI6IlJTMjU2In0=.eyJjdHgiOlt7ImRhdGEiOnsiY2xpZW50TGlicmFyeSI6Imh0dHBzOlwvXC90ZXN0ZmxleC5jeWJlcnNvdXJjZS5jb21cL21pY3JvZm9ybVwvYnVuZGxlXC92Mi42LjBcL2ZsZXgtbWljcm9mb3JtLm1pbi5qcyIsImNsaWVudExpYnJhcnlJbnRlZ3JpdHkiOiJzaGEyNTYtYWJjIn19XX0=.signature
+    header: { kid: kid-1, alg: RS256 }
+    kid: kid-1
+    alg: RS256
+    payload: { ctx: [{ data: { clientLibrary: 'https://testflex.cybersource.com/microform/bundle/v2.6.0/flex-microform.min.js', clientLibraryIntegrity: sha256-abc } }] }
+    clientLibrary: 'https://testflex.cybersource.com/microform/bundle/v2.6.0/flex-microform.min.js'
+    clientLibraryIntegrity: sha256-abc
